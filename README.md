@@ -4,7 +4,7 @@
 
 The repo consists primarily of templates and files in their respective directories. The files are the boilerplate that is used to set up a new project. The templates are used by the `universe` cli to configure the project (e.g. pin dependencies, create docker config).
 
-The most basic contribution is a new framework. Frameworks are quite general - anything from a single package.json file to an entire application. The only requirement is that they're a good place to start a project.
+The most basic contribution is a new framework. Frameworks are quite general - anything from a single package.json file to an entire application. The only requirement is that they're a good place to start a project. See the existing frameworks for examples.
 
 ### Before creating a PR
 
